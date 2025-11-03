@@ -1,0 +1,13 @@
+.blue-divider {
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 6px;
+  background: linear-gradient(90deg, #1976d2 0%, #2196f3 100%);
+  border: none;
+  margin-top: 0;
+  margin-bottom: 0;
+  box-shadow: 0 2px 8px #1976d233;
+}

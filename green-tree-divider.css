@@ -1,0 +1,22 @@
+.green-tree-divider {
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  height: 80px;
+  background: none;
+  overflow: hidden;
+  z-index: 10;
+  position: relative;
+  padding: 0;
+  line-height: 0;
+}
+@media (max-width: 900px) {
+  .green-tree-divider svg {
+    height: 48px !important;
+  }
+  .green-tree-divider {
+    height: 48px;
+  }
+}

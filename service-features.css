@@ -1,0 +1,64 @@
+/* Dịch vụ nổi bật dưới banner */
+.service-features {
+  background: #f8f8f8;
+  padding: 36px 0 32px 0;
+  width: 100vw;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  position: relative;
+  z-index: 10;
+}
+.service-features-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+.service-feature {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 2px 16px #0001;
+  padding: 28px 24px 18px 24px;
+  width: 320px;
+  min-height: 340px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.service-feature:hover {
+  box-shadow: 0 8px 32px #1976d233;
+  transform: translateY(-6px) scale(1.03);
+}
+.service-feature-icon {
+  margin-bottom: 18px;
+}
+.service-feature-title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.service-feature-desc {
+  font-size: 1.08rem;
+  color: #333;
+  text-align: center;
+  line-height: 1.6;
+}
+@media (max-width: 900px) {
+  .service-features-container {
+    flex-direction: column;
+    gap: 18px;
+    align-items: center;
+  }
+  .service-feature {
+    width: 98vw;
+    min-width: unset;
+    max-width: 420px;
+  }
+}
